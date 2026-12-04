@@ -1,0 +1,39 @@
+[project]
+name = "decision-intelligence"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "bcrypt>=5.0.0",
+    "chromadb>=1.5.9",
+    "fastapi>=0.162.5",
+    "langgraph>=1.2.25",
+    "neo4j>=6.4.1",
+    "nicegui>=4.0.0",
+    "openai>=3.58.0",
+    "openpyxl>=3.1.5",
+    "pymongo>=4.20.0",
+    "pymupdf>=2.1",
+    "python-dotenv>=1.2.4",
+    "python-jose>=3.5.0",
+    "requests>=2.34.2",
+    "tiktoken>=0.14.0",
+    "uvicorn>=0.54.0",
+    "xlrd>=2.0.2",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-cov>=7.1.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+# NiceGUI user fixture: the app entry point that registers all pages
+main_file = "frontend/main.py"
